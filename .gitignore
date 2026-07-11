@@ -1,0 +1,19 @@
+# Secrets - never commit
+.env
+.env.local
+*.key
+
+# Dependencies
+node_modules/
+
+# Logs / runtime
+*.log
+npm-debug.log*
+.DS_Store
+
+# Raw per-mechanism pulls (intermediate; the merged snapshot is committed)
+data/raw/
+
+# Local backups from the 2026-07-11 snapshot re-pull (not for publication)
+data/*.BACKUP-*
+data/raw.BACKUP-*/

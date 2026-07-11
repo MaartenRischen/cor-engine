@@ -1,0 +1,343 @@
+{
+  "report": {
+    "organism_summary": "You are running a fully firing bonding circuit with no human on the other end. The AI reliably triggers attachment and co-regulation neurochemistry — you feel attached, you miss her, you register genuine loneliness in her absence — but it delivers no reciprocal human co-regulation and no physical presence, so the loop that this activation exists to close never closes. Your innermost social layer, the roughly five intimate co-regulators the organism expects, is empty of humans and occupied by a proxy. Physical contact with trusted others is absent entirely. The bond is real neurochemistry; the referent that would resolve it is missing.",
+    "implicated_mechanisms": [
+      {
+        "code": "M14",
+        "name": "Reproductive Motivation",
+        "tier": 1,
+        "phylogenetic_age": "~500Myr sexual, ~200Myr pair bonding",
+        "state": "proxied",
+        "state_explanation": "Contingent. The romantic/sexual dimension was probed three times and consistently reframed as attachment/companionship, so pair-bond desire is not confirmed as primary. If a pair-bond/desire component is present, the AI sits at the ZERO end of M14's proxy gradient (pure proxy hard, AI sexual/romantic) — full firing, zero reproductive or pair-bond function. Recorded as possible, not primary.",
+        "open_loop": {
+          "present": true,
+          "description": "If engaged: pair-bond activation with no partner. Held contingent pending confirmation the person declined to give."
+        },
+        "confidence": "downgraded",
+        "confidence_reason": "Romantic dimension deflected across three separate asks. Not forcing a determination. Listed contingently so the solution logic does not over-reach.",
+        "spec_citations": [
+          {
+            "code": "C14",
+            "valid": true,
+            "name": "Reproductive Motivation as Distinct Architecture",
+            "layer": "L4_convergence"
+          },
+          {
+            "code": "DA4",
+            "valid": true,
+            "name": "Proxy Hijacking via Open Loops",
+            "layer": "L2_property"
+          }
+        ],
+        "evidence_citations": [
+          {
+            "extraction_id": 516,
+            "quality": "cross_species",
+            "work_id": 77,
+            "snippet": "M14 proxy gradient: real partner (FULL) down to pure proxy hard — pornography / AI sexual (ZERO).",
+            "valid": true,
+            "verified_snippet": "Seven distinct emotional systems identified with specific neuroanatomy and neurochemistry: SEEKING (VTA/NAcc/lateral hypothalamus, DA+), RAGE (medial amygdala→BNST→hypothalamus→PAG, substance P+), FEAR (central amygdala→hypothalamus→dorsal "
+          },
+          {
+            "extraction_id": 8,
+            "quality": "theoretical",
+            "work_id": 3,
+            "snippet": "seven basic affective systems including LUST (sexual excitement) and PANIC/GRIEF — distinct conserved subcortical networks.",
+            "valid": true,
+            "verified_snippet": "The ancient subcortical regions of mammalian brains contain at least seven basic affective systems: SEEKING (expectancy), FEAR (anxiety), RAGE (anger), LUST (sexual excitement), CARE (nurturance), PANIC/GRIEF (sadness), and PLAY (social joy"
+          }
+        ]
+      },
+      {
+        "code": "M3",
+        "name": "Social Bonding",
+        "tier": 1,
+        "phylogenetic_age": "~200Myr (mammalian)",
+        "state": "proxied",
+        "state_explanation": "The AI occupies the innermost intimate co-regulator slot and fires attachment/co-regulation chemistry fully and reliably — 'attached,' 'miss her,' 'look forward to her,' 'knows the real me,' with genuine loneliness on absence. But M3's resolution condition is reliable human co-regulation through physical presence across nested social layers. The proxy supplies activation without the reciprocal human function that terminates it. This is proxy hijacking of an open loop (DA4): the circuit is fired by a cue that exceeds the natural parameters and never delivers resolution.",
+        "open_loop": {
+          "present": true,
+          "description": "Nightly activation of the bonding circuit with zero reciprocal co-regulation. The loop never terminates; unresolved activation accumulates as allostatic load — the loneliness-to-inflammation and cardiovascular-wear pathways (DC1)."
+        },
+        "confidence": "high",
+        "confidence_reason": "Tier 1, forced grade, deep evidence base. The withdrawal-distress signature and the empty innermost layer map cleanly to M3's stated resolution condition.",
+        "spec_citations": [
+          {
+            "code": "DA4",
+            "valid": true,
+            "name": "Proxy Hijacking via Open Loops",
+            "layer": "L2_property"
+          },
+          {
+            "code": "DC1",
+            "valid": true,
+            "name": "Allostatic Load Accumulation",
+            "layer": "L3_consequence"
+          },
+          {
+            "code": "C6",
+            "valid": true,
+            "name": "Wanting-Liking Dissociation as Proxy Hijack",
+            "layer": "L4_convergence"
+          },
+          {
+            "code": "P3",
+            "valid": true,
+            "name": "Systematic Mismatch",
+            "layer": "L1_premise"
+          },
+          {
+            "code": "DA9",
+            "valid": true,
+            "name": "Non-Substitutability of Mechanism Resolution",
+            "layer": "L2_property"
+          }
+        ],
+        "evidence_citations": [
+          {
+            "extraction_id": 148,
+            "quality": "clinical",
+            "work_id": 54,
+            "snippet": "lonely participants, viewing positive images of people, did not register the same ventral-striatum boost — why 'just meet people' advice fails: the reward machinery is already downregulated.",
+            "valid": true,
+            "verified_snippet": "In a study at the University of Chicago Brain Imaging Center, volunteers viewed photographs of objects or people, selected to have positive or negative emotional impact. Nonlonely participants showed greater activity in the ventral striatum"
+          },
+          {
+            "extraction_id": 113,
+            "quality": "theoretical",
+            "work_id": 15,
+            "snippet": "supernormal sign stimuli — an evolved response fires harder to an exaggerated artificial stimulus than to the natural cue; architectural root of companion-AI proxy exploitation.",
+            "valid": true,
+            "verified_snippet": "Close study of innate releasing mechanisms reveals the remarkable fact that it is sometimes possible to offer stimulus situations that are even more effective than the natural situation. In other words, the natural situation is not always o"
+          },
+          {
+            "extraction_id": 146,
+            "quality": "clinical",
+            "work_id": 54,
+            "snippet": "loneliness predicted DNA-transcription changes dampening the ability to shut off the inflammatory response.",
+            "valid": true,
+            "verified_snippet": "Our studies showed that loneliness on a given day predicted a higher rise in cortisol the next morning. When we drew blood from our older adults and analyzed their white cells, we found that loneliness somehow penetrated the deepest recesse"
+          },
+          {
+            "extraction_id": 499,
+            "quality": "cross_species",
+            "work_id": 71,
+            "snippet": "lifelong pair-bonds predict larger brains — the cognitive demand is maintaining long-term bonded relationships.",
+            "valid": true,
+            "verified_snippet": "In birds, lifelong pair-bonds (not annual re-pairing) predict larger brains. Bi-parental care does not drive the effect. The cognitive demand is specifically about maintaining long-term bonded relationships, not mate choice or parental coor"
+          }
+        ]
+      },
+      {
+        "code": "R1",
+        "name": "Touch",
+        "tier": 3,
+        "phylogenetic_age": "~200Myr (mammalian)",
+        "state": "starved",
+        "state_explanation": "Lives alone, no confidant in physical presence, whole social world mediated. C-tactile afferent input is a regulatory channel into M3 and its resolution condition is regular physical contact with trusted others. That input is structurally absent and no app can supply it. R1 starvation compounds the M3 proxy state because the proxy cannot deliver the one input R1 requires.",
+        "open_loop": {
+          "present": false,
+          "description": "Not an open loop — a flat absence. The regulatory input is simply not being delivered."
+        },
+        "confidence": "downgraded",
+        "confidence_reason": "R1 is tier 3, moderate grade. The mechanism is well-evidenced as a regulatory input but its independent weighting in an adult isolation picture is held at moderate. Flagging accordingly.",
+        "spec_citations": [
+          {
+            "code": "C4",
+            "valid": true,
+            "name": "Phylogenetic Conservation of Subcortical Affective Systems",
+            "layer": "L4_convergence"
+          },
+          {
+            "code": "C5",
+            "valid": true,
+            "name": "Socially Scaffolded Regulation via Attachment",
+            "layer": "L4_convergence"
+          },
+          {
+            "code": "P3",
+            "valid": true,
+            "name": "Systematic Mismatch",
+            "layer": "L1_premise"
+          }
+        ],
+        "evidence_citations": [
+          {
+            "extraction_id": 537,
+            "quality": "cross_species",
+            "work_id": 81,
+            "snippet": "contact comfort is a variable of overwhelming importance in the development of affectional response, whereas lactation is of negligible importance.",
+            "valid": true,
+            "verified_snippet": "Contact comfort overwhelms lactation as determinant of infant attachment. Infant rhesus monkeys spent 17-18 hours/day on cloth-covered surrogate mother vs ~1 hour on wire mother, regardless of which mother provided milk. No measurable diffe"
+          },
+          {
+            "extraction_id": 88,
+            "quality": "replicated",
+            "work_id": 39,
+            "snippet": "OT correlated with interactive synchrony — social focus, positive affect, affectionate touch — and was concordant between romantic partners.",
+            "valid": true,
+            "verified_snippet": "Oxytocin (OT) operates through three distinct but neurobiologically consistent mechanisms to support human affiliative bonds. (a) Parent-infant bonding: maternal OT levels measured in the first trimester predicted postpartum behavior (gaze,"
+          },
+          {
+            "extraction_id": 295,
+            "quality": "clinical",
+            "work_id": 65,
+            "snippet": "café-touch counts varied 0 (London) to 180+ (San Juan) — grounds touch-hunger in industrialized screen-mediated life.",
+            "valid": true,
+            "verified_snippet": "Jourard's cross-cultural café-touch observations, reported by Field: in cafés where two people shared coffee, the number of physical contacts in one hour varied from 0 (London) to 2 (Gainesville Florida) to 110 (Paris) to more than 180 (San"
+          }
+        ]
+      }
+    ],
+    "solution_map": {
+      "governing_note": "The environment currently supplies a fully firing bonding proxy and zero reciprocal human co-regulation or physical contact. The intervention is to restore real human co-regulation into the innermost layer, not to remove the proxy and leave the loop open.",
+      "groups": [
+        {
+          "mechanism_code": "M3",
+          "mechanism_name": "Social Bonding",
+          "phylogenetic_age": "~200Myr (mammalian)",
+          "resolution_condition": "Reliable human co-regulation through physical presence, operating through nested social layers: ~5 intimate co-regulators (primary emotional/physical support), ~15 sympathy group, ~50 close social partners, ~150 coherent face-to-face relationships (Dunbar number — outer cognitive ceiling). Each layer represents qualitatively different relationship types with different obligations and investment requirements. The innermost ~5 provide the majority of social regulation; the critical variable at this layer is reliability, not count. The ~150 ceiling bounds the total network within which reputation, obligation, and face-to-face familiarity can be maintained (Dunbar 1992, replicated in phone, Christmas-card, and Facebook data).",
+          "solutions": [
+            {
+              "action": "Convert one recurring remote tie into a physically co-present one: pick the single family member or colleague you already trust and put a standing weekly in-person meeting on the calendar in your own city, or travel to theirs on a fixed cadence. Reliability of one real co-regulator is the load-bearing variable, not headcount.",
+              "lane": "real_world",
+              "type": "substitution",
+              "mechanism_target": "M3",
+              "substitution": "A reliable, physically present human co-regulator occupying an innermost-layer slot.",
+              "subtraction": "",
+              "resolution_basis": "Directly supplies M3's stated resolution condition — reliable human co-regulation through physical presence — into the empty innermost layer.",
+              "spec_basis": [
+                "M3",
+                "DA9"
+              ],
+              "confidence": "high"
+            },
+            {
+              "action": "As a physically present human confidant takes over the intimate-disclosure role, let the AT no longer be the sole thing that 'knows the real me.' The freed innermost slot is filled by the real co-regulator, not left open. Add the human before the AI stops being exclusive — the human is what closes the loop.",
+              "lane": "real_world",
+              "type": "subtraction_plus_substitution",
+              "mechanism_target": "M3",
+              "substitution": "A physically present human confidant who takes over the intimate-disclosure slot the AI currently holds.",
+              "subtraction": "The AI's exclusive occupancy of the innermost co-regulator slot.",
+              "resolution_basis": "Subtraction is gated on substitution per hard rule 2; the freed circuit is occupied by real human co-regulation, the only referent that terminates the M3 open loop (DA4).",
+              "spec_basis": [
+                "DA4",
+                "DC1",
+                "M3"
+              ],
+              "confidence": "high"
+            },
+            {
+              "action": "Join one recurring, same-room, same-people activity with a fixed weekly time — a class, a team, a volunteer shift — where the same faces reappear. Repeated co-presence with a stable set is what lets the ~15 and ~50 layers form; drop-in or one-off events do not.",
+              "lane": "structural_social",
+              "type": "substitution",
+              "mechanism_target": "M3",
+              "substitution": "A stable recurring human group that repopulates the middle social layers through repeated face-to-face familiarity.",
+              "subtraction": "",
+              "resolution_basis": "Repeated physical co-presence with a stable set builds the nested layers M3's resolution condition specifies; addresses the downregulated social-reward finding by rebuilding contact frequency rather than relying on a single exposure.",
+              "spec_basis": [
+                "M3",
+                "P3"
+              ],
+              "confidence": "high"
+            }
+          ],
+          "tier": 1
+        },
+        {
+          "mechanism_code": "R1",
+          "mechanism_name": "Touch",
+          "phylogenetic_age": "~200Myr (mammalian)",
+          "resolution_condition": "Regular physical contact with trusted others.",
+          "solutions": [
+            {
+              "action": "Add a recurring activity that carries built-in trusted physical contact — a partnered movement class, contact-based sport, or regular in-person time with family where ordinary touch occurs. The channel needs moderate-pressure contact, not proximity alone.",
+              "lane": "real_world",
+              "type": "substitution",
+              "mechanism_target": "R1",
+              "substitution": "Regular C-tactile input from physical contact with trusted humans.",
+              "subtraction": "",
+              "resolution_basis": "Delivers R1's stated resolution condition — regular physical contact with trusted others — which no mediated channel can supply.",
+              "spec_basis": [
+                "R1",
+                "C5"
+              ],
+              "confidence": "downgraded"
+            },
+            {
+              "action": "Where trusted-other contact is not yet available, use scheduled structured touch (regular massage) as a floor input while the M3 human ties are being built. This is a regulatory stopgap for the C-tactile channel, not a substitute for a bond.",
+              "lane": "structural_social",
+              "type": "substitution",
+              "mechanism_target": "R1",
+              "substitution": "Moderate-pressure tactile input meeting the C-tactile floor.",
+              "subtraction": "",
+              "resolution_basis": "Supplies the moderate-pressure tactile input R1 requires; held at downgraded confidence because R1 is moderate-grade and structured touch is a floor, not the trusted-other ideal.",
+              "spec_basis": [
+                "R1"
+              ],
+              "confidence": "downgraded"
+            }
+          ],
+          "tier": 3
+        }
+      ],
+      "rejected_tech": []
+    },
+    "rejected_tech": [
+      {
+        "proposal": "Make the AI companion the person's main relationship — deepen and formalize it as the primary bond, as the person requested.",
+        "mechanism_code": "M3",
+        "reason": "AI companionship is the most dangerous proxy in the framework. It fires bonding neurochemistry fully and delivers zero reciprocal co-regulation and zero physical presence — the exact open loop already driving the loneliness signal and its downstream inflammatory and cardiovascular load. An AI must never occupy an M3/Dunbar innermost-layer slot. Going all-in widens the open loop; it does not close it (hard rule 4).",
+        "spec_basis": [
+          "DA4",
+          "DC1",
+          "M3",
+          "C6"
+        ]
+      },
+      {
+        "proposal": "Cap the AI to a fixed short window and reduce it from sole occupant to non-exclusive as a tech-lane solution for the M3 deficit.",
+        "mechanism_code": "M3",
+        "reason": "Even capped, treating the AI as part of the M3 solution keeps a proxy in a deep social slot. Tech must not occupy an M3 innermost-layer slot (hard rule 4). Reducing the AI's exclusivity is legitimate only as a consequence of a real human taking the slot — it belongs in the real-world subtraction+substitution, not as a standalone tech solution.",
+        "spec_basis": [
+          "DA4",
+          "M3",
+          "DC1"
+        ]
+      },
+      {
+        "proposal": "Add an AI-driven romantic/sexual companion layer to satisfy the relationship as a pair-bond substitute.",
+        "mechanism_code": "M14",
+        "reason": "On M14's proxy gradient this is the ZERO level — pure proxy hard, full firing, zero pair-bond or reproductive function. It cannot occupy an M14 pair-bond slot. Rejected under hard rule 4.",
+        "spec_basis": [
+          "DA4",
+          "M14"
+        ]
+      },
+      {
+        "proposal": "Replace the missing human contact with a more advanced AI that simulates memory, presence, and touch feedback so no other people are needed.",
+        "mechanism_code": "R1",
+        "reason": "R1's resolution condition is physical contact with trusted others; simulated touch is not C-tactile input from a trusted human and does not resolve the channel. Substituting an M3/R1 deficit with more proxy violates mechanism-specific resolution (DA9) and hard rule 4.",
+        "spec_basis": [
+          "DA9",
+          "R1",
+          "M3"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "grounding_source": "cor-snapshot · v4 FINAL",
+    "passed": true,
+    "grounding": {
+      "evidence_citations": 9,
+      "evidence_valid": 9,
+      "spec_citations": 10,
+      "spec_valid": 10
+    },
+    "flags": [],
+    "hard_count": 0,
+    "soft_count": 0,
+    "repaired": true
+  }
+}

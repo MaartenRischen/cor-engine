@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cor — symptom-to-solution engine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- ── Landing ───────────────────────────────────────────────── -->
+    <section id="view-landing" class="view active">
+      <header class="masthead">
+        <div class="wordmark">Cor</div>
+        <p class="tagline">Symptom &rarr; implicated mechanism &rarr; what changes the input.</p>
+        <p class="subtag">An evolutionary-mechanistic read of the organism. The hardware works. The environment is wrong.</p>
+      </header>
+
+      <div class="intake-card">
+        <label for="symptom" class="field-label">Describe what's wrong</label>
+        <textarea id="symptom" rows="4" placeholder="e.g. I lie awake for hours every night. I'm exhausted but my mind won't switch off."></textarea>
+        <div class="examples" id="examples"></div>
+        <button id="begin" class="primary">Begin intake</button>
+        <p class="disclaimer">Not medical advice. A diagnostic read of mechanism mismatch, grounded in the live Cor specification.</p>
+      </div>
+
+      <footer class="ground-footer" id="ground-footer"></footer>
+    </section>
+
+    <!-- ── Intake ────────────────────────────────────────────────── -->
+    <section id="view-intake" class="view">
+      <div class="intake-grid">
+        <div class="intake-main">
+          <div class="progress-row">
+            <span class="phase-tag">ADAPTIVE INTAKE</span>
+            <span class="qcount" id="qcount"></span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+
+          <h2 class="question" id="question"></h2>
+          <div class="options" id="options"></div>
+
+          <div class="answer-row">
+            <input id="answer" type="text" placeholder="Type your answer…" autocomplete="off" />
+            <button id="send" class="primary">Next</button>
+          </div>
+          <p class="hint">Pick an option or type your own. The interview narrows to the implicated mechanism(s).</p>
+        </div>
+
+        <aside class="mech-panel">
+          <div class="panel-title">Mechanisms in view</div>
+          <div id="candidates" class="candidates"></div>
+          <div class="panel-foot" id="panel-foot"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ── Report ────────────────────────────────────────────────── -->
+    <section id="view-report" class="view">
+      <div id="report-root"></div>
+      <div class="report-actions">
+        <button id="restart" class="ghost">New intake</button>
+      </div>
+    </section>
+
+    <!-- ── Loading overlay ───────────────────────────────────────── -->
+    <div id="overlay" class="overlay">
+      <div class="overlay-inner">
+        <div class="pulse"></div>
+        <div class="overlay-text" id="overlay-text">Reading against the spec…</div>
+      </div>
+    </div>
+
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
