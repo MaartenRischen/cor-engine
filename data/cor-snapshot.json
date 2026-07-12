@@ -53,13 +53,13 @@
             "code": "P2",
             "name": "Domain-Sensitive Interacting Adaptations",
             "description": "The organism contains evolved, domain-sensitive, interacting functional adaptations.",
-            "evidence_count": 191
+            "evidence_count": 192
           },
           {
             "code": "P3",
             "name": "Systematic Mismatch",
             "description": "Modern environments often push these adaptations outside their expected or regulatable operating ranges.",
-            "evidence_count": 118
+            "evidence_count": 138
           }
         ],
         "child": {
@@ -75,7 +75,7 @@
               "code": "DA2",
               "name": "Socially Scaffolded Regulation",
               "description": "Human regulation is constitutively socially scaffolded; social context is likely the highest-leverage cross-cutting input dimension.",
-              "evidence_count": 114
+              "evidence_count": 128
             },
             {
               "code": "DA3",
@@ -150,98 +150,208 @@
                   "name": "Inclusive Fitness as Loss Function",
                   "description": "Natural selection operates on inclusive fitness — survival plus reproduction weighted by relatedness — establishing a single loss function that all evolved motivational architecture serves, as demonstrated independently by Darwinian selection theory, Hamilton's kin-selection formalism, and experimental altruistic-punishment findings that humans enforce cooperation at personal cost where inclusive-fitness logic predicts.",
                   "evidence_count": 4,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "P1",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C10",
                   "name": "Threat-Detection via Ancient Subcortical Circuits",
                   "description": "Threat detection and defensive response are mediated by phylogenetically ancient subcortical circuits (amygdala, periaqueductal gray, hypothalamus) that operate pre-attentively and can override cortical processing — established independently by Panksepp's FEAR-system neuroanatomy, the Öhman/Mineka backward-masking fear-module research program, and Nesse's clinical evolutionary psychiatry linking panic and anxiety to these defensive systems.",
                   "evidence_count": 5,
-                  "forces_mechanism": "M1"
+                  "forces_mechanism": "M1",
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DA8",
+                      "relation": "instantiates",
+                      "confidence": "medium"
+                    },
+                    {
+                      "foundation_code": "DA5",
+                      "relation": "instantiates",
+                      "confidence": "medium"
+                    },
+                    {
+                      "foundation_code": "DA1",
+                      "relation": "instantiates",
+                      "confidence": "medium"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C11",
                   "name": "Reciprocity, Norm Enforcement, and Coalition Architecture",
                   "description": "Humans have specialized architecture for reciprocal exchange, cheater detection, norm enforcement, and coalitional identity — supported independently by Fehr & Gächter's experimental altruistic-punishment findings, Boehm's reverse-dominance coalition dynamics in hunter-gatherer anthropology, and Tomasello's shared-intentionality comparative-cognition research.",
                   "evidence_count": 5,
-                  "forces_mechanism": "M11"
+                  "forces_mechanism": "M11",
+                  "foundation_parents": [],
+                  "grounded": false
                 },
                 {
                   "code": "C12",
                   "name": "Developmental Calibration within Evolved Ranges",
                   "description": "Specific physiological and behavioral systems calibrate during specific developmental windows to environmental inputs within evolved parameters; inputs outside those parameters produce persistent miscalibration — established independently by Bowlby's attachment developmental calibration, McEwen's HPA-axis calibration neuroendocrinology, and Felitti's ACE Study dose-response evidence for durable effects of early-life exposure.",
                   "evidence_count": 5,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DA7",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C13",
                   "name": "Aversive Outputs as Intelligible Defensive Signals",
                   "description": "Many aversive psychological and physiological outputs (anxiety, low mood, pain, grief, fatigue, anger) are intelligible defensive signals produced by architecture that is functioning correctly in response to inputs outside its expected operating range — established independently by Nesse's 'good reasons for bad feelings' evolutionary psychiatry, Panksepp's affective neuroscience of conserved aversive systems, and Fehr & Gächter's finding that anger/moralistic outrage is the proximate mechanism for prosocial norm enforcement rather than a dysregulation.",
                   "evidence_count": 5,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DA1",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C14",
                   "name": "Reproductive Motivation as Distinct Architecture",
                   "description": "Reproductive motivation (desire, attraction, pair-bonding) is a distinct architectural system independent of general-purpose pursuit, with sex-differentiated substrates and a characteristic proxy gradient from real partner to pure proxy — established independently by Panksepp's LUST-circuit affective neuroscience, Buss's sexual strategies theory and sex-differentiated mate preferences research, and Haselton/Buss's error-management prediction of sex-differentiated perceptual biases around mating cues.",
                   "evidence_count": 5,
-                  "forces_mechanism": "M14"
+                  "forces_mechanism": "M14",
+                  "foundation_parents": [],
+                  "grounded": false
                 },
                 {
                   "code": "C2",
                   "name": "Domain-Sensitive Organism Architecture",
                   "description": "The human organism contains evolved, domain-sensitive, interacting functional adaptations rather than a general-purpose learner — supported independently by Tooby & Cosmides' design-principle derivation, Panksepp's conserved subcortical affective-motivational systems, and Bowlby's attachment-as-primary-motivational-system framework.",
                   "evidence_count": 9,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "P2",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C3",
                   "name": "Systematic EEA-Modern Environment Mismatch",
                   "description": "Modern post-agricultural, post-industrial environments push evolved adaptations outside their expected operating ranges in systematic and predictable ways — established independently by Eaton & Konner's discordance hypothesis, Li/van Vugt/Colarelli's mismatch-identification framework, Boyd & Richerson's gene-culture coevolution constraint (matched must include cultural scaffolding), and Henrich's WEIRD empirical diagnostic showing Western populations anchor the extreme end of the cross-cultural distribution.",
                   "evidence_count": 9,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "P3",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C4",
                   "name": "Phylogenetic Conservation of Subcortical Affective Systems",
                   "description": "The core affective-motivational systems (SEEKING, FEAR, RAGE, CARE, PANIC/GRIEF, PLAY, LUST) are anatomically and functionally conserved across mammals and extend into birds for specific systems — established independently by Panksepp's deep-brain-stimulation and cross-species neuroscience, Bowlby's attachment cross-mammalian homology, and Hrdy's cross-primate parental/alloparental evidence.",
                   "evidence_count": 8,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DA8",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C5",
                   "name": "Socially Scaffolded Regulation via Attachment",
                   "description": "Human regulation is constitutively socially scaffolded: the organism's default expectation is proximity to trusted co-regulators, and this scaffolding is architectural rather than optional — established independently by Coan's Social Baseline Theory fMRI program, Bowlby's attachment theory, Hrdy's cooperative-breeding thesis, Dunbar's social-brain hypothesis, and Holt-Lunstad's mortality meta-analysis showing 50% survival advantage from strong social relationships.",
                   "evidence_count": 11,
-                  "forces_mechanism": "M3"
+                  "forces_mechanism": "M3",
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DA2",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C6",
                   "name": "Wanting-Liking Dissociation as Proxy Hijack",
                   "description": "Motivational pursuit ('wanting', mediated by mesolimbic dopamine) is dissociable from hedonic satisfaction ('liking'), creating an open-loop vulnerability where proxy cues can activate the SEEKING system without providing the conditions that normally terminate or resolve it — established independently by Berridge & Robinson's incentive-salience neuroscience, Tinbergen's supernormal-stimuli ethology, and Panksepp's SEEKING-circuit affective neuroscience.",
                   "evidence_count": 7,
-                  "forces_mechanism": "M2"
+                  "forces_mechanism": "M2",
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DA4",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C7",
                   "name": "Adverse Experience Cascading Dose-Response",
                   "description": "Chronic or developmental adverse experiences cascade across physiological systems in a dose-response manner, with effects that propagate and self-maintain across domains (metabolic, immune, neural, behavioral) — established independently by Felitti's ACE Study clinical epidemiology, McEwen's allostatic-load neuroendocrinology, and Panksepp's cross-system inhibition evidence for affective-system propagation.",
                   "evidence_count": 7,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DA3",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C8",
                   "name": "Error Management Asymmetry in Defensive Systems",
                   "description": "Defensive systems evolved under asymmetric error costs err reliably toward over-activation (false-positive) because the cost of missing a true threat historically exceeded the cost of reacting to a non-threat — established independently by Nesse's smoke-detector principle in evolutionary psychiatry, Haselton & Buss's Error Management Theory in evolutionary social psychology, and the Öhman/Mineka fear-module visual-attention program in cognitive neuroscience.",
                   "evidence_count": 5,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DA5",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 },
                 {
                   "code": "C9",
                   "name": "Allostatic Load Accumulation",
                   "description": "Chronic unresolved activation of stress-response systems produces cumulative physiological damage across multiple organ systems (allostatic load), reversible in part by environmental correction — established independently by McEwen's neuroendocrinology of allostasis and allostatic load, Felitti's ACE dose-response clinical epidemiology, and Sapolsky's primate stress physiology linking hierarchy type to cortisol and downstream pathology.",
                   "evidence_count": 8,
-                  "forces_mechanism": null
+                  "forces_mechanism": null,
+                  "foundation_parents": [
+                    {
+                      "foundation_code": "DC1",
+                      "relation": "instantiates",
+                      "confidence": "high"
+                    }
+                  ],
+                  "grounded": true
                 }
               ],
               "child": {
@@ -251,7 +361,7 @@
                     "code": "M1",
                     "name": "Threat Management",
                     "description": "Detects danger. Makes you freeze, fight, or flee.",
-                    "evidence_count": 115,
+                    "evidence_count": 114,
                     "tier": 1,
                     "grade": "forced",
                     "convergence_codes": [
@@ -274,7 +384,7 @@
                     "code": "M11",
                     "name": "Cooperation / Alliance",
                     "description": "Reciprocal exchange, cheater detection, coalitional identity.",
-                    "evidence_count": 73,
+                    "evidence_count": 82,
                     "tier": 2,
                     "grade": "strongly_supported",
                     "convergence_codes": [
@@ -285,7 +395,7 @@
                     "code": "M12",
                     "name": "Contamination Avoidance",
                     "description": "Disgust system. Pathogen avoidance extended to moral/social contamination.",
-                    "evidence_count": 11,
+                    "evidence_count": 12,
                     "tier": 2,
                     "grade": "strongly_supported",
                     "convergence_codes": [
@@ -310,7 +420,7 @@
                     "code": "M14",
                     "name": "Reproductive Motivation",
                     "description": "Three components — desire, attraction, and pair bonding — that can work independently of each other. This system shapes much more of human behavior than reproduction itself.",
-                    "evidence_count": 57,
+                    "evidence_count": 58,
                     "tier": 1,
                     "grade": "forced",
                     "convergence_codes": [
@@ -332,7 +442,7 @@
                     "code": "M3",
                     "name": "Social Bonding",
                     "description": "Forms bonds with other humans. Pain-grade distress when they're gone.",
-                    "evidence_count": 191,
+                    "evidence_count": 205,
                     "tier": 1,
                     "grade": "forced",
                     "convergence_codes": [
@@ -382,7 +492,7 @@
                     "code": "M7",
                     "name": "Circadian Regulation",
                     "description": "Synchronizes every system to the light-dark cycle. Master timing architecture.",
-                    "evidence_count": 20,
+                    "evidence_count": 26,
                     "tier": 1,
                     "grade": "forced",
                     "convergence_codes": [
@@ -422,7 +532,7 @@
                     "code": "R1",
                     "name": "Touch",
                     "description": "C-tactile nerve input to bonding. Regulatory channel, not a motivation.",
-                    "evidence_count": 18,
+                    "evidence_count": 21,
                     "tier": 3,
                     "grade": "moderate",
                     "convergence_codes": [
@@ -443,7 +553,7 @@
       "convergences": 14,
       "mechanisms": 15
     },
-    "note": "Layers represent the derivation pyramid (frame->premise->property->consequence->convergence->mechanism). No per-node parent FK exists between foundation layers; nesting is layer-wise. Mechanism<->convergence linkage is carried on each mechanism node's convergence_codes."
+    "note": "Layers represent the derivation pyramid (frame->premise->property->consequence->convergence->mechanism). Each L4 convergence node carries foundation_parents (the foundation(s) it instantiates, from the declared v2_foundation_convergences junction) plus a grounded flag; grounded=false means the convergence has no foundational parent and is left open by design (currently C11 and C14). No per-node parent FK exists between the foundation layers themselves; that nesting is layer-wise. Mechanism<->convergence linkage is carried on each mechanism node's convergence_codes."
   },
   "foundation_nodes": {
     "OF1": {
@@ -472,14 +582,14 @@
       "name": "Domain-Sensitive Interacting Adaptations",
       "layer": "L1_premise",
       "description": "The organism contains evolved, domain-sensitive, interacting functional adaptations.",
-      "evidence_count": 191
+      "evidence_count": 192
     },
     "P3": {
       "code": "P3",
       "name": "Systematic Mismatch",
       "layer": "L1_premise",
       "description": "Modern environments often push these adaptations outside their expected or regulatable operating ranges.",
-      "evidence_count": 118
+      "evidence_count": 138
     },
     "DA1": {
       "code": "DA1",
@@ -493,7 +603,7 @@
       "name": "Socially Scaffolded Regulation",
       "layer": "L2_property",
       "description": "Human regulation is constitutively socially scaffolded; social context is likely the highest-leverage cross-cutting input dimension.",
-      "evidence_count": 114
+      "evidence_count": 128
     },
     "DA3": {
       "code": "DA3",
@@ -682,7 +792,7 @@
       "name": "Threat Management",
       "layer": "L5_mechanism",
       "description": "Detects danger. Makes you freeze, fight, or flee.",
-      "evidence_count": 115,
+      "evidence_count": 114,
       "tier": 1,
       "grade": "forced"
     },
@@ -700,7 +810,7 @@
       "name": "Cooperation / Alliance",
       "layer": "L5_mechanism",
       "description": "Reciprocal exchange, cheater detection, coalitional identity.",
-      "evidence_count": 73,
+      "evidence_count": 82,
       "tier": 2,
       "grade": "strongly_supported"
     },
@@ -709,7 +819,7 @@
       "name": "Contamination Avoidance",
       "layer": "L5_mechanism",
       "description": "Disgust system. Pathogen avoidance extended to moral/social contamination.",
-      "evidence_count": 11,
+      "evidence_count": 12,
       "tier": 2,
       "grade": "strongly_supported"
     },
@@ -727,7 +837,7 @@
       "name": "Reproductive Motivation",
       "layer": "L5_mechanism",
       "description": "Three components — desire, attraction, and pair bonding — that can work independently of each other. This system shapes much more of human behavior than reproduction itself.",
-      "evidence_count": 57,
+      "evidence_count": 58,
       "tier": 1,
       "grade": "forced"
     },
@@ -745,7 +855,7 @@
       "name": "Social Bonding",
       "layer": "L5_mechanism",
       "description": "Forms bonds with other humans. Pain-grade distress when they're gone.",
-      "evidence_count": 191,
+      "evidence_count": 205,
       "tier": 1,
       "grade": "forced"
     },
@@ -781,7 +891,7 @@
       "name": "Circadian Regulation",
       "layer": "L5_mechanism",
       "description": "Synchronizes every system to the light-dark cycle. Master timing architecture.",
-      "evidence_count": 20,
+      "evidence_count": 26,
       "tier": 1,
       "grade": "forced"
     },
@@ -808,7 +918,7 @@
       "name": "Touch",
       "layer": "L5_mechanism",
       "description": "C-tactile nerve input to bonding. Regulatory channel, not a motivation.",
-      "evidence_count": 18,
+      "evidence_count": 21,
       "tier": 3,
       "grade": "moderate"
     }
@@ -823,7 +933,7 @@
       "description": "Defensive system responding to threat cues. Includes offensive mode (frustration-aggression) absorbed from old M3 RAGE.",
       "resolution_conditions": "Safety established, threat eliminated or avoided.",
       "mismatch_prediction": "Modern threats — debt, emails, social media, status anxiety — can't be fought or fled. System stays on.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (resolvability/actionability axis; true DA4 proxy only at floor): acute danger you can fight/flee then escape (FULL) → real present threat resolved by a trusted other (PARTIAL) → chronic slow-burn real threat, no terminating action (MIXED) → abstract/anticipated threat, no physical target (MINIMAL) → engineered supernormal outrage/threat media (ZERO; CONTESTABLE)",
       "convergence_codes": [
         "C10"
       ],
@@ -859,7 +969,7 @@
       "description": "Physical activity as zeitgeber, anti-inflammatory, mood regulator.",
       "resolution_conditions": "Movement that's part of daily life rather than set aside as 'exercise'. Hunter-gatherers typically moved 9-15 km a day as a side effect of how they lived.",
       "mismatch_prediction": "Sedentarism. Gym sessions as partial compensation.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (Kind B: inverts the usual proxy story — the real input is withdrawn, not a false cue fired; ordered by how much of the all-day muscle-activity distribution is supplied): all-day incidental movement of foraging life, locomotion plus active rest postures (FULL) → a physically active job, farming/manual labour/walking-heavy trade (ATTENUATED) → mostly sedentary day broken up by walking, standing and fidgeting / incidental NEAT (PARTIAL) → sedentary day plus a discrete gym/exercise session, a partial re-supply not a false cue (MINIMAL) → chair-bound sedentarism with essentially no movement (DEFEATED). All five EVIDENCED. Most contestable: the gym (MINIMAL) ranked below incidental all-day NEAT (PARTIAL) — would swap on a fitness/mortality rather than distribution axis.",
       "convergence_codes": [
         "C3",
         "C9"
@@ -888,10 +998,10 @@
       "tier": 2,
       "grade": "strongly_supported",
       "eli5": "Reciprocal exchange, cheater detection, coalitional identity.",
-      "description": "Reciprocity + norm enforcement + alliance dynamics. Absorbs old M10 (Cooperation) and M11 (Coalitional). NOTE: Tier 2 reflects epistemic honesty. No single convergence FORCES a dedicated mechanism — but four converging streams strongly support it.",
+      "description": "Reciprocity + norm enforcement + alliance dynamics. Absorbs old M10 (Cooperation) and M11 (Coalitional). NOTE: Tier 2 is a confidence grade, not an entailment status. M11 IS entailment-forced - convergence C11 forces it - and its four converging streams (Fehr & Gächter, Boehm, Tomasello, Trivers) strongly support it without reaching the top confidence tier.",
       "resolution_conditions": "Trusted reciprocal network with norm enforcement within a group small enough for direct reputation tracking (~150, the same Dunbar cognitive ceiling that bounds M3). Norm enforcement requires repeated direct interaction where defectors can be identified, remembered, and sanctioned — this tracking capacity is bounded by the same neocortex-ratio constraint (Dunbar 1992, Dunbar & Shultz 2007). Beyond ~150, cooperation requires institutional scaffolding (formal rules, third-party enforcement, shared fictions) rather than direct reciprocity. No shared fiction at the direct-reciprocity layer.",
       "mismatch_prediction": "Anonymous transactions, ghosting, no shared narrative.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (cue ≈ constant alliance/reciprocity machinery; FULL→PARTIAL is resolution-via-prosthesis — institutions re-supply the same function beyond ~150 — so proxy failure begins at MIXED; ordered by how much enforceable reciprocal function reaches a real reputation-bearing counterparty): trusted reciprocal network under ~150 with direct reputation tracking and norm enforcement (FULL; EVIDENCED) → institutionally-scaffolded cooperation beyond ~150, formal rules / third-party enforcement / shared fictions (PARTIAL; EVIDENCED) → market exchange among strangers backed by gameable reputation systems (MIXED) → coalition-signaling and parasocial alliance via symbolic in-group markers (MINIMAL) → anonymous one-shot transactions and AI 'allies' with no reputation and no shared narrative (ZERO; architecture-derived). Most contestable: the PARTIAL/MIXED boundary — where proxy failure begins.",
       "convergence_codes": [
         "C11"
       ],
@@ -922,7 +1032,7 @@
       "description": "Three-domain disgust (pathogen, sexual, moral). Behavioral immune system.",
       "resolution_conditions": "Clean food, clean social environment, moral disgust contained.",
       "mismatch_prediction": "Moral disgust weaponized in politics, purity spirals.",
-      "proxy_gradient": null,
+      "proxy_gradient": "3-rung EVIDENCED pathogen-disgust gradient (FULL→PARTIAL→MIXED): clean food + clean social environment, disgust firing on real pathogen cues (FULL) → vulnerability-calibrated over-firing, e.g. pregnancy/immunosuppression (PARTIAL) → behavioral-immune smoke-detector false positives on harmless people (MIXED; floor). ▼ DEMOTED, non-ordinal SPECULATIVE/CONTESTED moral-disgust extension (per #1583, confirmed by ext597 Tybur — moral disgust functionally distinct, shares only the expressive component; ext105 d≈0): purity-coded social aversion + weaponized moral disgust / purity spirals — unordered, NOT rungs; the purity-spiral/dehumanization mismatch prediction lives entirely here on the weakest evidence. Registered resolution_conditions untouched; the 'moral disgust contained' clause is flagged CONTESTED.",
       "convergence_codes": [
         "C2",
         "C8"
@@ -951,7 +1061,7 @@
       "description": "Pontzer's constrained energy model. Energy is redistributed, not burned.",
       "resolution_conditions": "Effortful, diverse, seasonal whole foods. Metabolic variety.",
       "mismatch_prediction": "Ultra-processed foods defeating satiety signals.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (Kind B: the satiety / intake-termination signal itself is progressively disabled then actively defeated, not a constant cue hijacked; scale = food-processing intensity, ordered by how much regulatory function the food permits): effortful, diverse, seasonal whole foods (FULL; EVIDENCED) → minimally processed traditional whole foods (ATTENUATED) → conventionally processed energy-dense food (PARTIAL) → energy-dense palatable food optimized for crave (MINIMAL) → ultra-processed bliss-point food, an engineered supernormal stimulus (DEFEATED; EVIDENCED). Endpoints EVIDENCED, middle three architecture-derived. Most contestable: whether the ATTENUATED/PARTIAL/MINIMAL middle is three real tiers or a bimodal whole-vs-ultra-processed split.",
       "convergence_codes": [
         "C3",
         "C6",
@@ -963,7 +1073,9 @@
         "Pontzer",
         "Keys"
       ],
-      "cascade_suppresses": [],
+      "cascade_suppresses": [
+        "M2"
+      ],
       "cascade_suppressed_by": [],
       "cascade_interacts": [],
       "sex_differentiated": false,
@@ -1021,7 +1133,7 @@
       "description": "General-purpose seeking system. SCOPE CHANGE from v3: sexual motivation removed (now M14). M2's resolution conditions narrow to: engagement with real-world challenges producing tangible outcomes, goal progress, skill building, resource acquisition.",
       "resolution_conditions": "Engagement with real challenges producing tangible outcomes.",
       "mismatch_prediction": "Variable-reward apps fire SEEKING without resolution. Open loop.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (cue constant = SEEKING/wanting; ordered by tangible outcome + consummatory-liking closure supplied, not by cue strength): engaging a real challenge that yields a real outcome (FULL; EVIDENCED) → knowledge work with a real but abstracted, delayed outcome (PARTIAL) → variable-reward app/feed with intermittent real payoff (MIXED) → infinite novelty, content scroll/idle browsing (MINIMAL) → machine gambling engineered for time-on-device with guaranteed net loss (ZERO; EVIDENCED). Most contestable: the MIXED-app vs MINIMAL-scroll ordering.",
       "convergence_codes": [
         "C6"
       ],
@@ -1034,10 +1146,10 @@
       "cascade_suppresses": [],
       "cascade_suppressed_by": [
         "M1",
+        "M13",
         "M3",
         "M7",
-        "M8",
-        "M13"
+        "M8"
       ],
       "cascade_interacts": [
         "M4",
@@ -1057,7 +1169,7 @@
       "description": "Attachment and co-regulation system. Includes grief mode (absorbed from old M9 GRIEF). Two states: security (enables broadly) and grief (suppresses broadly).",
       "resolution_conditions": "Reliable human co-regulation through physical presence, operating through nested social layers: ~5 intimate co-regulators (primary emotional/physical support), ~15 sympathy group, ~50 close social partners, ~150 coherent face-to-face relationships (Dunbar number — outer cognitive ceiling). Each layer represents qualitatively different relationship types with different obligations and investment requirements. The innermost ~5 provide the majority of social regulation; the critical variable at this layer is reliability, not count. The ~150 ceiling bounds the total network within which reputation, obligation, and face-to-face familiarity can be maintained (Dunbar 1992, replicated in phone, Christmas-card, and Facebook data).",
       "mismatch_prediction": "Nuclear family, isolated living, mediated contact substituting for physical presence.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (ordered by real co-regulatory function supplied, not amount of contact): reliable physically co-present inner circle (FULL) → real bonded inner circle held at a distance, remote contact (PARTIAL) → large mediated network routing only partly to real co-presence (MIXED) → one-sided parasocial attachment to a non-reciprocating figure (MINIMAL) → AI companion engineered to simulate a reciprocating bond (ZERO; EVIDENCED-theoretical on ext595). Off-gradient: isolated/solo living = empty-shelf deprivation, not a rung.",
       "convergence_codes": [
         "C5"
       ],
@@ -1094,7 +1206,7 @@
       "description": "Play system develops social skills. Absent in threatened or ill animals.",
       "resolution_conditions": "Age-matched, self-directed, unsupervised play. Physical.",
       "mismatch_prediction": "Structured activities replacing free play. Screens replacing bodies. Play deprivation.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (cue ≈ constant PLAY/SEEKING social-joy pull, fired in attenuated/substitute form at lower screen levels; ordered by how much real embodied reciprocity with an identity-bearing partner survives): age-matched, self-directed, unsupervised physical play with peers (FULL; EVIDENCED) → adult-structured supervised physical activity, organized sports (PARTIAL) → screen-mediated multiplayer play with real peers (MIXED) → solitary single-player screen play, no reciprocating partner (MINIMAL) → engineered companion-AI / supernormal variable-reward 'play' product (ZERO; architecture-derived). Most contestable: screen-mediated-real-peers (MIXED) ranked above solitary scripted game (MINIMAL).",
       "convergence_codes": [
         "C2",
         "C4",
@@ -1129,7 +1241,7 @@
       "description": "Rank regulation. Shame, pride, submission, defeat, rank vigilance. Not optional — runs continuously.",
       "resolution_conditions": "Acceptable position in ~150-person reference group. Earned prestige preferred over coerced dominance (Henrich & Gil-White distinction — needs explicit treatment).",
       "mismatch_prediction": "Global comparison via social media. Millions of \"peers.\" Status-defeat cascade.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (cue ≈ constant comparison/ranking signal; ordered primarily by real standing supplied in a real knowable group, with prestige>dominance quality folded in at the top): earned prestige in a small face-to-face group (FULL; EVIDENCED) → coerced/unstable dominance rank in a real group (PARTIAL; EVIDENCED) → status-striving in a large impersonal society (MIXED; EVIDENCED) → global mediated comparison by follower/like counts (MINIMAL; architecture-derived) → purchased status signals, luxury-brand display (ZERO; architecture-derived). Most contestable: purchased-signals (ZERO) vs social-media comparison (MINIMAL) floor ordering.",
       "convergence_codes": [
         "C2",
         "C7",
@@ -1164,7 +1276,7 @@
       "description": "vmPFC-DRN controllability circuit. Learned helplessness is the DEFAULT; agency is the override. Critical for breaking cascades.",
       "resolution_conditions": "Genuine action-outcome feedback. Decision latitude.",
       "mismatch_prediction": "Abstract work where effort doesn't visibly register. Rigid hierarchies. Bureaucratic systems.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (Kind A but the cue is detection of response-outcome contingency, not a constant appetitive drive; ordered by real causal efficacy over fitness-relevant outcomes supplied): decision latitude over consequential, visibly-feedbacking outcomes (FULL; EVIDENCED) → high demand with reduced but real decision latitude (PARTIAL; EVIDENCED) → abstract/surveilled/screen-mediated work where effort doesn't visibly register (MIXED; EVIDENCED) → chronically uncontrollable real environment, learned helplessness (MINIMAL; EVIDENCED) → engineered simulated-agency loop (slot machine/game/dashboard) firing the contingency cue with zero real consequence (ZERO; architecture-derived). Dual-axis: PARTIAL→MINIMAL withdraw real contingency, ZERO substitutes a false one; most contestable: the MINIMAL-vs-ZERO ordering.",
       "convergence_codes": [
         "C8",
         "C13"
@@ -1195,7 +1307,7 @@
       "description": "SCN master clock. Gates metabolism, immunity, cognition, mood. Mismatch is usually timing/quality, not duration.",
       "resolution_conditions": "Dark-cued sleep onset, bright daylight exposure, consistent rhythm.",
       "mismatch_prediction": "Electric light, blue screens, shift work, caffeine",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (Kind B: not a constant-cue hijack — the entraining light signal itself degrades and is finally inverted; ordered by per-individual signal degradation): outdoor light-dark cycle with dark-cued sleep (FULL) → indoor daytime light with a mostly-dark, dimly-lit night (ATTENUATED) → correctly-phased clock overridden by a misaligned social schedule / social jetlag (PARTIAL) → shift work and always-on connectivity with the dark cue largely gone (MINIMAL) → evening blue-light screens actively mis-setting the clock, false daylight at biological night (DEFEATED). All five EVIDENCED. Most contestable: social-jetlag (PARTIAL) vs shift-work (MINIMAL) ordering, and whether screens' signal-inversion is the true floor.",
       "convergence_codes": [
         "C3",
         "C9",
@@ -1208,7 +1320,9 @@
         "Roenneberg",
         "Czeisler"
       ],
-      "cascade_suppresses": [],
+      "cascade_suppresses": [
+        "M2"
+      ],
       "cascade_suppressed_by": [],
       "cascade_interacts": [],
       "sex_differentiated": false,
@@ -1225,7 +1339,7 @@
       "description": "Cytokine signaling system. Overrides voluntary intention. Hub connecting inflammation to depression via DA3 cascade.",
       "resolution_conditions": "Pathogen cleared, inflammation resolved.",
       "mismatch_prediction": "Chronic low-grade inflammation from diet, sedentarism, social isolation.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (Kind B: the trigger drifts from a real clearable pathogen toward psychosocial/lifestyle signals with nothing to clear AND the inflammatory off-switch degrades; ordered by how achievable clear→resolve→baseline remains): acute infection/injury fought off and fully resolved (FULL) → recurrent acute stress resolving each time but with incomplete recovery (ATTENUATED) → sustained lifestyle drivers (sedentarism, poor diet, sleep loss) keeping inflammation simmering (PARTIAL) → chronic social isolation/status stress defeating the inflammatory off-switch (MINIMAL) → self-sustaining chronic low-grade inflammation, allostatic-load collapse (DEFEATED). All five EVIDENCED. Most contestable: lifestyle-drivers (PARTIAL) ranked above social-isolation (MINIMAL) — could legitimately swap or collapse.",
       "convergence_codes": [
         "C3",
         "C7",
@@ -1238,7 +1352,10 @@
         "Danese",
         "Irwin"
       ],
-      "cascade_suppresses": [],
+      "cascade_suppresses": [
+        "M2",
+        "M14"
+      ],
       "cascade_suppressed_by": [],
       "cascade_interacts": [],
       "sex_differentiated": false,
@@ -1253,9 +1370,9 @@
       "grade": "forced",
       "eli5": "Distributed care — the organism expects a village, not solo parenting.",
       "description": "Parental and alloparental care system. Oxytocin/prolactin circuits.",
-      "resolution_conditions": "A distributed care network rather than solo or dyadic parenting. Traditional-society data typically shows multiple non-parent caregivers (~4+); the critical variable is the presence of a network.",
+      "resolution_conditions": "A distributed care network rather than solo or dyadic parenting. Traditional-society data typically shows multiple non-parent caregivers (~4+); the critical resolving variable is the presence + continuity of real alloparental supply (care + provisioning), NOT bare kinship.",
       "mismatch_prediction": "Nuclear family without alloparental network. Parent burnout cascade.",
-      "proxy_gradient": null,
+      "proxy_gradient": "TWO scales (#1581). Axis A — real alloparental supply (empty-shelf/deprivation axis; ordered by caregiver count × continuity, NOT kinship): distributed ~4+ kin-and-community network (FULL) → multiple reliable caregivers incl. high-quality paid care (REDUCED) → single intermittent helper / high-turnover institutional care (THIN) → solo/dyadic parent, no network (EMPTY SHELF; deprivation floor, not a proxy). Axis B — fake-fix proxy (real alloparental function ≈0 for both; ordered by completeness of the caregiver-OTHER counterfeit): screen/app babysitter → AI/robot 'caregiver' (ZERO; architecture-derived).",
       "convergence_codes": [
         "C1",
         "C4",
@@ -1269,7 +1386,9 @@
         "Panksepp",
         "Kenkel"
       ],
-      "cascade_suppresses": [],
+      "cascade_suppresses": [
+        "M14"
+      ],
       "cascade_suppressed_by": [],
       "cascade_interacts": [],
       "sex_differentiated": false,
@@ -1286,7 +1405,7 @@
       "description": "NOT a motivational system. Regulatory input to M3. C-tactile afferents.",
       "resolution_conditions": "Regular physical contact with trusted others.",
       "mismatch_prediction": "Touch-starved modern environments. Kangaroo care evidence: 40% mortality reduction in premature infants.",
-      "proxy_gradient": null,
+      "proxy_gradient": "5 levels (CONTESTED — possibly Kind C; NOT a flagship; cue–function separability premise disputed per #1584): affectionate touch from a trusted, reciprocating other (FULL) → affective touch from a non-intimate caregiver / massage (PARTIAL) → incidental, non-affective everyday contact (MIXED) → weighted / deep-pressure substitute, no living other (MINIMAL; SPECULATIVE/future-conditional) → synthetic/haptic/AI C-tactile stimulation, zero relational embedding (ZERO; SPECULATIVE/future-conditional). Ordered by remaining relational/bond function; monotonic_ok=False — MINIMAL and ZERO both have zero relational function, split only by a secondary cue-magnitude axis.",
       "convergence_codes": [
         "C4",
         "C5"

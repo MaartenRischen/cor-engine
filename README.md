@@ -105,7 +105,7 @@ paraphrase from memory. The tools are backed by a committed snapshot,
 `data/cor-snapshot.json`, a build-time pull of the live Cor records with ids and
 codes preserved so every citation resolves to a real row.
 
-Snapshot dated **2026-07-11**, matching live Cor at that time:
+Snapshot dated **2026-07-12**, matching live Cor at that time:
 
 - **122 works, 608 extractions, 930 evidence links** (the canonical dashboard counts).
 - 15 mechanisms (full records), the full derivation pyramid of 46 nodes, and 577
@@ -124,7 +124,7 @@ MCP access) with `npm run merge-snapshot`.
 - **No safety or crisis layer.** It does not detect or handle crisis input, and it
   is not a clinical or wellness tool. Do not put it in front of vulnerable users.
 - **Grounded against a committed snapshot, not a live database.** The snapshot is
-  dated 2026-07-11. Live Cor may have moved since; rebuild to refresh.
+  dated 2026-07-12. Live Cor may have moved since; rebuild to refresh.
 - **One model, one path.** No auth, no persistence beyond in-memory sessions, no
   rate limiting. It is a demonstration, not infrastructure.
 
