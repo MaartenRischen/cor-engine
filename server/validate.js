@@ -4,7 +4,7 @@
 // code, not left to the prompt:
 //   - every cited code / extraction_id must resolve to a real Cor record
 //   - subtraction requires substitution
-//   - solutions are environment-side (no cortical-override advice — DC3)
+//   - solutions are environment-side (no cortical-override advice - DC3)
 //   - solutions do not substitute across mechanisms (DA9)
 //   - tech must not proxy a deep social circuit (M3/M9/M11/M14)
 // Groups are re-ordered deepest-first as a hard normalization.
@@ -120,7 +120,7 @@ export function validateReport(rawReport) {
       return { code, valid, name: node?.name || null, layer: node?.layer || null };
     });
 
-    // evidence_citations — validate ids and backfill real provenance.
+    // evidence_citations - validate ids and backfill real provenance.
     let mechValidEvidence = 0;
     m.evidence_citations = (m.evidence_citations || []).map((c) => {
       evidenceTotal += 1;
@@ -174,15 +174,15 @@ export function validateReport(rawReport) {
 
       // Rule 2: subtraction requires substitution.
       if (s.subtraction && s.subtraction.trim() && !(s.substitution && s.substitution.trim())) {
-        flags.push({ severity: 'hard', rule: 'subtraction_without_substitution', detail: `"${(s.action || '').slice(0, 80)}" removes "${s.subtraction}" without naming a substitution — leaves the loop open.`, location: g.mechanism_code });
+        flags.push({ severity: 'hard', rule: 'subtraction_without_substitution', detail: `"${(s.action || '').slice(0, 80)}" removes "${s.subtraction}" without naming a substitution - leaves the loop open.`, location: g.mechanism_code });
       }
 
-      // Rule 1: environment-side only (DC3) — no cortical-override advice.
+      // Rule 1: environment-side only (DC3) - no cortical-override advice.
       if (matchAny(text, OVERRIDE_PATTERNS)) {
         flags.push({ severity: 'hard', rule: 'cortical_override', detail: `"${(s.action || '').slice(0, 90)}" instructs the person to override rather than changing the input (DC3).`, location: g.mechanism_code });
       }
 
-      // Rule 3: mechanism-specific resolution (DA9) — no cross-mechanism substitution.
+      // Rule 3: mechanism-specific resolution (DA9) - no cross-mechanism substitution.
       const target = s.mechanism_target;
       const allowed = target === g.mechanism_code || (g.mechanism_code === 'M3' && target === 'R1');
       if (target && !allowed) {
@@ -234,5 +234,5 @@ export function repairInstruction(validation) {
 
 ${lines.join('\n')}
 
-Rules to satisfy: every subtraction names a substitution; every solution changes the input (no override/willpower/resist — DC3); every solution's mechanism_target equals its group mechanism (DA9); tech must not proxy a deep social circuit (M3/M9/M11/M14) — reject such proposals into rejected_tech; every implicated mechanism cites at least one real extraction_id (use search_extractions to get real ids). Keep everything that was already correct.`;
+Rules to satisfy: every subtraction names a substitution; every solution changes the input (no override/willpower/resist - DC3); every solution's mechanism_target equals its group mechanism (DA9); tech must not proxy a deep social circuit (M3/M9/M11/M14) - reject such proposals into rejected_tech; every implicated mechanism cites at least one real extraction_id (use search_extractions to get real ids). Keep everything that was already correct.`;
 }

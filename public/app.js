@@ -85,7 +85,7 @@ function loadExamples() {
 function renderIntake(data) {
   $('#qcount').textContent = `QUESTION ${data.questionNumber} / ${data.maxQuestions}`;
   $('#progress-fill').style.width = Math.min(100, (data.questionNumber / data.maxQuestions) * 100) + '%';
-  $('#question').textContent = data.question || '—';
+  $('#question').textContent = data.question || '-';
 
   const opts = $('#options');
   opts.replaceChildren();
@@ -135,7 +135,7 @@ function specChip(c) {
   return h('span', {
     class: 'spec-chip' + (c.valid ? '' : ' invalid'),
     text: c.code,
-    title: c.valid ? `${c.code}${c.name ? ' — ' + c.name : ''}${c.layer ? ' (' + c.layer + ')' : ''}` : `${c.code} — not a real Cor record`,
+    title: c.valid ? `${c.code}${c.name ? ' - ' + c.name : ''}${c.layer ? ' (' + c.layer + ')' : ''}` : `${c.code} - not a real Cor record`,
   });
 }
 
@@ -168,9 +168,9 @@ function mechCard(m) {
 
   card.append(h('p', { class: 'mech-body', text: m.state_explanation || '' }));
   if (m.open_loop && m.open_loop.present && m.open_loop.description)
-    card.append(h('div', { class: 'openloop-line', text: 'Open loop — ' + m.open_loop.description }));
+    card.append(h('div', { class: 'openloop-line', text: 'Open loop - ' + m.open_loop.description }));
   if (m.confidence === 'downgraded' && m.confidence_reason)
-    card.append(h('div', { class: 'openloop-line', text: 'Confidence downgraded — ' + m.confidence_reason }));
+    card.append(h('div', { class: 'openloop-line', text: 'Confidence downgraded - ' + m.confidence_reason }));
 
   if ((m.spec_citations || []).length) {
     const row = h('div', { class: 'cite-row' }, h('span', { class: 'cite-label', text: 'spec' }));
@@ -218,7 +218,7 @@ function solGroup(g) {
   ['real_world', 'structural_social', 'tech'].forEach((laneKey) => {
     const sols = (g.solutions || []).filter((s) => s.lane === laneKey);
     const lane = h('div', { class: 'lane ' + laneKey }, h('div', { class: 'lane-title', text: LANE_TITLES[laneKey] }));
-    if (!sols.length) lane.append(h('div', { class: 'lane-empty', text: '—' }));
+    if (!sols.length) lane.append(h('div', { class: 'lane-empty', text: '-' }));
     else sols.forEach((s) => lane.append(solutionEl(s)));
     lanes.append(lane);
   });
@@ -241,7 +241,7 @@ function renderReport(data) {
   // grounding / rule-check bar
   const g = v.grounding || {};
   const bar = h('div', { class: 'ground-bar' },
-    h('span', { class: 'ground-badge ' + (v.passed ? 'ok' : 'warn'), text: v.passed ? 'RULES ENFORCED' : (v.hard_count + ' RULE FLAG(S)') }),
+    h('span', { class: 'ground-badge ' + (v.passed ? 'ok' : 'warn'), text: v.passed ? 'No rule flags · grounding verified' : (v.hard_count + ' RULE FLAG(S)') }),
     h('span', { class: 'ground-item' }, 'grounding ', h('b', { text: data.grounding ? data.grounding.source : (v.grounding_source || '') })),
     data.grounding ? h('span', { class: 'ground-item' }, h('b', { text: data.grounding.lookups }), ' live Cor lookups') : null,
     h('span', { class: 'ground-item' }, 'evidence ', h('b', { text: `${g.evidence_valid}/${g.evidence_citations}` }), ' verified'),
@@ -267,7 +267,7 @@ function renderReport(data) {
   (sm.groups || []).forEach((grp) => root.append(solGroup(grp)));
 
   if ((sm.rejected_tech || []).length) {
-    const rej = h('div', { class: 'rejected' }, h('div', { class: 'rejected-title', text: 'Rejected — tech that would proxy a deep circuit' }));
+    const rej = h('div', { class: 'rejected' }, h('div', { class: 'rejected-title', text: 'Rejected - tech that would proxy a deep circuit' }));
     sm.rejected_tech.forEach((t) =>
       rej.append(h('div', { class: 'reject-item' },
         h('div', { class: 'reject-proposal' }, h('span', { class: 'x', text: '✕' }), t.proposal + (t.mechanism_code ? `  (${t.mechanism_code})` : '')),

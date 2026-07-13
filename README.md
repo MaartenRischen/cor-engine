@@ -4,9 +4,10 @@ A working prototype built on the Cor specification (see [cor.demismatch.com](htt
 
 A person describes what is wrong. An adaptive interview narrows it to the evolved
 mechanism(s) in mismatch. The engine returns a spec-grounded analysis and a
-solution map ordered by phylogenetic depth. Every mechanism claim and every
-solution is grounded against real Cor records, and the framework's core rules
-are enforced in code, not just requested in a prompt.
+solution map ordered by phylogenetic depth. Every mechanism claim is grounded
+against real Cor records that must resolve in code. The four doctrine rules are a
+deterministic backstop layered over the prompt, not full semantic enforcement; the
+exact boundary is spelled out below.
 
 The premise, stated plainly: modern suffering is often accurate biological
 signaling in a mismatched environment, not a defect in the person. The hardware
@@ -15,12 +16,24 @@ organism, not the mind.
 
 ---
 
-## The point of this repo: rules enforced in code
+## The point of this repo: what is enforced, and how
 
-The interesting part is `server/validate.js`. The model does not get to hand-wave
-a "solution." Every final report is checked against the framework in code, and a
-report that breaks a hard rule is sent back for one repair round before the user
-ever sees it.
+**What is hard-enforced in code:** grounding. `validate.js` rejects any
+`extraction_id` or spec code that does not resolve to a committed record, backfills
+provenance from the record rather than trusting the model, and hard-fails any
+mechanism asserted with zero valid evidence. Invented citations structurally cannot
+ship.
+
+**What is a deterministic backstop, not semantic enforcement:** the four doctrine
+rules. Two check model-populated schema fields (subtraction/substitution,
+mechanism_target) and so depend on honest self-report; two are lexical checks
+(override language, tech-proxy-in-deep-social-slot). All four are also stated in the
+prompt. So a keyword-detectable class of violation cannot ship unflagged, and one
+repair round is forced. A violation phrased outside the trigger vocabulary can pass.
+That is the honest boundary.
+
+Every final report is checked against the framework in code, and a report that
+breaks a hard rule is sent back for one repair round before the user ever sees it.
 
 The four hard rules:
 
@@ -41,15 +54,15 @@ The four hard rules:
    M9 care, M11 cooperation, M14 pair-bond). A tech "solution" that proxies a deep
    social circuit is flagged as a hard violation and routed to `rejected_tech`.
 
-Rule 4 firing on a real report, plus the repair instruction it generates, is
-captured in `rule4-demo-output.txt` (human-readable) and `rule4-demo-report.json`
-(the full report object). Reproduce it with `node scripts/rule4-demo.mjs` while
-the server is running.
+Rule 4 firing plus the repair instruction it generates is captured in
+`rule4-demo-output.txt` (human-readable) and `rule4-demo-report.json` (the full
+report object). Reproduce it with `node scripts/rule4-demo.mjs` while the server is
+running.
 
-Beyond the four rules, `validate.js` also enforces grounding: every cited spec
-code and `extraction_id` must resolve to a real Cor record, provenance is
-backfilled from the record rather than trusted from the model, and a mechanism
-asserted with zero valid evidence is a hard failure.
+Read the demo honestly: in the live run the model self-handled the violation at the
+doctrine layer and the code-level rule never fired; Part B plants the violation to
+demonstrate the backstop catches it. The backstop exists. It has not been shown to
+catch anything a model would emit unprompted.
 
 ---
 
@@ -105,11 +118,14 @@ paraphrase from memory. The tools are backed by a committed snapshot,
 `data/cor-snapshot.json`, a build-time pull of the live Cor records with ids and
 codes preserved so every citation resolves to a real row.
 
-Snapshot dated **2026-07-12**, matching live Cor at that time:
+Snapshot dated **2026-07-12**:
 
-- **122 works, 608 extractions, 930 evidence links** (the canonical dashboard counts).
-- 15 mechanisms (full records), the full derivation pyramid of 46 nodes, and 577
-  unique extractions cached for citation.
+- **930 evidence links** and **577 mechanism/foundation-linked extractions** ship in
+  this snapshot and are what the model can cite. 608 extractions exist in live Cor;
+  the 577 linked to a mechanism or foundation are the citable subset shipped here.
+- **122 works in live Cor**, referenced by `work_id`. The snapshot ships extractions
+  and links, not work records.
+- 15 mechanisms (full records) and the full derivation pyramid of 46 nodes.
 
 No token and no network call at runtime: the snapshot is the grounding source and
 ships in the repo, so `npm start` works on a clean clone. Rebuild it (requires Cor
@@ -121,8 +137,10 @@ MCP access) with `npm run merge-snapshot`.
 
 - **Not deployed and not a product.** It is a local prototype meant to demonstrate
   that the Cor specification can drive grounded, rule-checked reasoning.
-- **No safety or crisis layer.** It does not detect or handle crisis input, and it
-  is not a clinical or wellness tool. Do not put it in front of vulnerable users.
+- **No safety or crisis layer.** It accepts free-text descriptions of distress and
+  does no crisis detection or routing. It is not a clinical or wellness tool. This
+  is surfaced in the app UI, not only here. Do not put it in front of vulnerable
+  users.
 - **Grounded against a committed snapshot, not a live database.** The snapshot is
   dated 2026-07-12. Live Cor may have moved since; rebuild to refresh.
 - **One model, one path.** No auth, no persistence beyond in-memory sessions, no

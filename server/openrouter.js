@@ -15,7 +15,7 @@ const MAX_GROUNDING_CALLS = 24;
 function apiKey() {
   const key = process.env.OPENROUTER_API_KEY;
   if (!key) {
-    throw new Error('OPENROUTER_API_KEY is not set. Put it in .env (gitignored) — see .env.example.');
+    throw new Error('OPENROUTER_API_KEY is not set. Put it in .env (gitignored) - see .env.example.');
   }
   return key;
 }

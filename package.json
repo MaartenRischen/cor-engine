@@ -2,7 +2,7 @@
   "name": "cor-engine",
   "version": "0.1.0",
   "private": true,
-  "description": "Cor — symptom-to-solution engine. Adaptive mechanism intake, spec-grounded analysis, phylogenetically-ordered solution map.",
+  "description": "Cor - symptom-to-solution engine. Adaptive mechanism intake, spec-grounded analysis, phylogenetically-ordered solution map.",
   "type": "module",
   "engines": {
     "node": ">=20"

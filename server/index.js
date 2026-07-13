@@ -1,4 +1,4 @@
-// Cor engine — server. Holds secrets, brokers all model + Cor MCP calls,
+// Cor engine - server. Holds secrets, brokers all model + Cor MCP calls,
 // runs the three-stage flow: adaptive intake -> analysis -> solution map.
 
 import 'dotenv/config';
@@ -13,8 +13,8 @@ import { validateReport, repairInstruction } from './validate.js';
 import { mechanismIndex, groundingSource, dashboardCounts } from './grounding.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const PORT = process.env.PORT || 3000;
-const MAX_QUESTIONS = 7; // hard cap (task: ~5–7)
+const PORT = process.env.PORT || 3077;
+const MAX_QUESTIONS = 7; // hard cap (task: ~5-7)
 
 const MECH_INDEX_JSON = JSON.stringify(mechanismIndex(), null, 1);
 const INTAKE_SYSTEM = intakeSystem(MECH_INDEX_JSON);

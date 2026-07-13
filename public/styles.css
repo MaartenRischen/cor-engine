@@ -1,4 +1,4 @@
-/* Cor — clinical instrument aesthetic. Flat, precise, restrained. */
+/* Cor - clinical instrument aesthetic. Flat, precise, restrained. */
 
 :root {
   --bg:        #0a0c0f;
@@ -10,7 +10,7 @@
   --ink:       #e8edf2;
   --ink-2:     #aab6c4;
   --ink-3:     #6b7888;
-  --accent:    #46d6c0;   /* cold teal — the instrument signal */
+  --accent:    #46d6c0;   /* cold teal - the instrument signal */
   --accent-dim:#1d3b39;
 
   /* mechanism states */

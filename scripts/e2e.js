@@ -1,7 +1,7 @@
 // End-to-end smoke test: drives a full intake -> report against the live model.
 const BASE = process.env.BASE || 'http://localhost:3077';
 const SYMPTOM = process.argv[2] ||
-  "I lie awake for hours every night. I'm exhausted but my mind won't switch off — it replays conversations and money worries, and I end up scrolling my phone in the dark until 2am. I live alone.";
+  "I lie awake for hours every night. I'm exhausted but my mind won't switch off - it replays conversations and money worries, and I end up scrolling my phone in the dark until 2am. I live alone.";
 
 async function post(path, body) {
   const r = await fetch(BASE + path, {
@@ -14,10 +14,10 @@ async function post(path, body) {
 
 // Plausible per-turn answers so the interview has something coherent to narrow.
 const SCRIPTED = [
-  'Racing thoughts — I keep replaying work conflicts and comparing myself to colleagues who are ahead of me.',
+  'Racing thoughts - I keep replaying work conflicts and comparing myself to colleagues who are ahead of me.',
   'I scroll my phone in bed with the lights off, usually until 1 or 2am.',
   'I live alone and most days I do not have a real conversation with anyone I trust.',
-  'Mornings are dark — I leave for work before sunrise and sit under office lighting all day.',
+  'Mornings are dark - I leave for work before sunrise and sit under office lighting all day.',
   'Yes, the worry is mostly about falling behind and what people think of me.',
   'No regular physical contact with anyone. Months.',
   'Caffeine in the afternoon, yes.',
@@ -60,6 +60,6 @@ const SCRIPTED = [
     }
   }
   const rej = r.solution_map?.rejected_tech || [];
-  if (rej.length) { console.log('\nREJECTED TECH:'); rej.forEach((t) => console.log(`  ✕ ${t.proposal} (${t.mechanism_code}) — ${t.reason}`)); }
+  if (rej.length) { console.log('\nREJECTED TECH:'); rej.forEach((t) => console.log(`  ✕ ${t.proposal} (${t.mechanism_code}) - ${t.reason}`)); }
   console.log('\nquestionsAsked:', data.questionsAsked);
 })().catch((e) => { console.error('E2E FAILED:', e.message); process.exit(1); });

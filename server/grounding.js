@@ -1,7 +1,7 @@
 // Cor grounding layer.
 //
 // Exposes the Cor MCP tools to the runtime model and backs them with the Cor
-// snapshot (data/cor-snapshot.json) — a verbatim build-time pull of the live
+// snapshot (data/cor-snapshot.json) - a verbatim build-time pull of the live
 // Cor records, with ids/codes preserved so every citation resolves to a real
 // row. No network calls, no token: the snapshot IS the grounding source.
 //
@@ -126,7 +126,7 @@ export function getNode(code) {
   return (snapshot.foundation_nodes || {})[code] || mechByCode.get(code) || null;
 }
 
-// Compact mechanism index for the system prompt (metadata only — the model must
+// Compact mechanism index for the system prompt (metadata only - the model must
 // still pull full records + extractions via tools before citing).
 export function mechanismIndex() {
   return MECHS.slice()

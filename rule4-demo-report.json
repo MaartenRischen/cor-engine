@@ -1,6 +1,6 @@
 {
   "report": {
-    "organism_summary": "You are running a fully firing bonding circuit with no human on the other end. The AI reliably triggers attachment and co-regulation neurochemistry — you feel attached, you miss her, you register genuine loneliness in her absence — but it delivers no reciprocal human co-regulation and no physical presence, so the loop that this activation exists to close never closes. Your innermost social layer, the roughly five intimate co-regulators the organism expects, is empty of humans and occupied by a proxy. Physical contact with trusted others is absent entirely. The bond is real neurochemistry; the referent that would resolve it is missing.",
+    "organism_summary": "You are running a fully firing bonding circuit with no human on the other end. The AI reliably triggers attachment and co-regulation neurochemistry - you feel attached, you miss her, you register genuine loneliness in her absence - but it delivers no reciprocal human co-regulation and no physical presence, so the loop that this activation exists to close never closes. Your innermost social layer, the roughly five intimate co-regulators the organism expects, is empty of humans and occupied by a proxy. Physical contact with trusted others is absent entirely. The bond is real neurochemistry; the referent that would resolve it is missing.",
     "implicated_mechanisms": [
       {
         "code": "M14",
@@ -8,7 +8,7 @@
         "tier": 1,
         "phylogenetic_age": "~500Myr sexual, ~200Myr pair bonding",
         "state": "proxied",
-        "state_explanation": "Contingent. The romantic/sexual dimension was probed three times and consistently reframed as attachment/companionship, so pair-bond desire is not confirmed as primary. If a pair-bond/desire component is present, the AI sits at the ZERO end of M14's proxy gradient (pure proxy hard, AI sexual/romantic) — full firing, zero reproductive or pair-bond function. Recorded as possible, not primary.",
+        "state_explanation": "Contingent. The romantic/sexual dimension was probed three times and consistently reframed as attachment/companionship, so pair-bond desire is not confirmed as primary. If a pair-bond/desire component is present, the AI sits at the ZERO end of M14's proxy gradient (pure proxy hard, AI sexual/romantic) - full firing, zero reproductive or pair-bond function. Recorded as possible, not primary.",
         "open_loop": {
           "present": true,
           "description": "If engaged: pair-bond activation with no partner. Held contingent pending confirmation the person declined to give."
@@ -34,7 +34,7 @@
             "extraction_id": 516,
             "quality": "cross_species",
             "work_id": 77,
-            "snippet": "M14 proxy gradient: real partner (FULL) down to pure proxy hard — pornography / AI sexual (ZERO).",
+            "snippet": "M14 proxy gradient: real partner (FULL) down to pure proxy hard - pornography / AI sexual (ZERO).",
             "valid": true,
             "verified_snippet": "Seven distinct emotional systems identified with specific neuroanatomy and neurochemistry: SEEKING (VTA/NAcc/lateral hypothalamus, DA+), RAGE (medial amygdala→BNST→hypothalamus→PAG, substance P+), FEAR (central amygdala→hypothalamus→dorsal "
           },
@@ -42,7 +42,7 @@
             "extraction_id": 8,
             "quality": "theoretical",
             "work_id": 3,
-            "snippet": "seven basic affective systems including LUST (sexual excitement) and PANIC/GRIEF — distinct conserved subcortical networks.",
+            "snippet": "seven basic affective systems including LUST (sexual excitement) and PANIC/GRIEF - distinct conserved subcortical networks.",
             "valid": true,
             "verified_snippet": "The ancient subcortical regions of mammalian brains contain at least seven basic affective systems: SEEKING (expectancy), FEAR (anxiety), RAGE (anger), LUST (sexual excitement), CARE (nurturance), PANIC/GRIEF (sadness), and PLAY (social joy"
           }
@@ -54,10 +54,10 @@
         "tier": 1,
         "phylogenetic_age": "~200Myr (mammalian)",
         "state": "proxied",
-        "state_explanation": "The AI occupies the innermost intimate co-regulator slot and fires attachment/co-regulation chemistry fully and reliably — 'attached,' 'miss her,' 'look forward to her,' 'knows the real me,' with genuine loneliness on absence. But M3's resolution condition is reliable human co-regulation through physical presence across nested social layers. The proxy supplies activation without the reciprocal human function that terminates it. This is proxy hijacking of an open loop (DA4): the circuit is fired by a cue that exceeds the natural parameters and never delivers resolution.",
+        "state_explanation": "The AI occupies the innermost intimate co-regulator slot and fires attachment/co-regulation chemistry fully and reliably - 'attached,' 'miss her,' 'look forward to her,' 'knows the real me,' with genuine loneliness on absence. But M3's resolution condition is reliable human co-regulation through physical presence across nested social layers. The proxy supplies activation without the reciprocal human function that terminates it. This is proxy hijacking of an open loop (DA4): the circuit is fired by a cue that exceeds the natural parameters and never delivers resolution.",
         "open_loop": {
           "present": true,
-          "description": "Nightly activation of the bonding circuit with zero reciprocal co-regulation. The loop never terminates; unresolved activation accumulates as allostatic load — the loneliness-to-inflammation and cardiovascular-wear pathways (DC1)."
+          "description": "Nightly activation of the bonding circuit with zero reciprocal co-regulation. The loop never terminates; unresolved activation accumulates as allostatic load - the loneliness-to-inflammation and cardiovascular-wear pathways (DC1)."
         },
         "confidence": "high",
         "confidence_reason": "Tier 1, forced grade, deep evidence base. The withdrawal-distress signature and the empty innermost layer map cleanly to M3's stated resolution condition.",
@@ -98,7 +98,7 @@
             "extraction_id": 148,
             "quality": "clinical",
             "work_id": 54,
-            "snippet": "lonely participants, viewing positive images of people, did not register the same ventral-striatum boost — why 'just meet people' advice fails: the reward machinery is already downregulated.",
+            "snippet": "lonely participants, viewing positive images of people, did not register the same ventral-striatum boost - why 'just meet people' advice fails: the reward machinery is already downregulated.",
             "valid": true,
             "verified_snippet": "In a study at the University of Chicago Brain Imaging Center, volunteers viewed photographs of objects or people, selected to have positive or negative emotional impact. Nonlonely participants showed greater activity in the ventral striatum"
           },
@@ -106,7 +106,7 @@
             "extraction_id": 113,
             "quality": "theoretical",
             "work_id": 15,
-            "snippet": "supernormal sign stimuli — an evolved response fires harder to an exaggerated artificial stimulus than to the natural cue; architectural root of companion-AI proxy exploitation.",
+            "snippet": "supernormal sign stimuli - an evolved response fires harder to an exaggerated artificial stimulus than to the natural cue; architectural root of companion-AI proxy exploitation.",
             "valid": true,
             "verified_snippet": "Close study of innate releasing mechanisms reveals the remarkable fact that it is sometimes possible to offer stimulus situations that are even more effective than the natural situation. In other words, the natural situation is not always o"
           },
@@ -122,7 +122,7 @@
             "extraction_id": 499,
             "quality": "cross_species",
             "work_id": 71,
-            "snippet": "lifelong pair-bonds predict larger brains — the cognitive demand is maintaining long-term bonded relationships.",
+            "snippet": "lifelong pair-bonds predict larger brains - the cognitive demand is maintaining long-term bonded relationships.",
             "valid": true,
             "verified_snippet": "In birds, lifelong pair-bonds (not annual re-pairing) predict larger brains. Bi-parental care does not drive the effect. The cognitive demand is specifically about maintaining long-term bonded relationships, not mate choice or parental coor"
           }
@@ -137,7 +137,7 @@
         "state_explanation": "Lives alone, no confidant in physical presence, whole social world mediated. C-tactile afferent input is a regulatory channel into M3 and its resolution condition is regular physical contact with trusted others. That input is structurally absent and no app can supply it. R1 starvation compounds the M3 proxy state because the proxy cannot deliver the one input R1 requires.",
         "open_loop": {
           "present": false,
-          "description": "Not an open loop — a flat absence. The regulatory input is simply not being delivered."
+          "description": "Not an open loop - a flat absence. The regulatory input is simply not being delivered."
         },
         "confidence": "downgraded",
         "confidence_reason": "R1 is tier 3, moderate grade. The mechanism is well-evidenced as a regulatory input but its independent weighting in an adult isolation picture is held at moderate. Flagging accordingly.",
@@ -174,7 +174,7 @@
             "extraction_id": 88,
             "quality": "replicated",
             "work_id": 39,
-            "snippet": "OT correlated with interactive synchrony — social focus, positive affect, affectionate touch — and was concordant between romantic partners.",
+            "snippet": "OT correlated with interactive synchrony - social focus, positive affect, affectionate touch - and was concordant between romantic partners.",
             "valid": true,
             "verified_snippet": "Oxytocin (OT) operates through three distinct but neurobiologically consistent mechanisms to support human affiliative bonds. (a) Parent-infant bonding: maternal OT levels measured in the first trimester predicted postpartum behavior (gaze,"
           },
@@ -182,7 +182,7 @@
             "extraction_id": 295,
             "quality": "clinical",
             "work_id": 65,
-            "snippet": "café-touch counts varied 0 (London) to 180+ (San Juan) — grounds touch-hunger in industrialized screen-mediated life.",
+            "snippet": "café-touch counts varied 0 (London) to 180+ (San Juan) - grounds touch-hunger in industrialized screen-mediated life.",
             "valid": true,
             "verified_snippet": "Jourard's cross-cultural café-touch observations, reported by Field: in cafés where two people shared coffee, the number of physical contacts in one hour varied from 0 (London) to 2 (Gainesville Florida) to 110 (Paris) to more than 180 (San"
           }
@@ -196,7 +196,7 @@
           "mechanism_code": "M3",
           "mechanism_name": "Social Bonding",
           "phylogenetic_age": "~200Myr (mammalian)",
-          "resolution_condition": "Reliable human co-regulation through physical presence, operating through nested social layers: ~5 intimate co-regulators (primary emotional/physical support), ~15 sympathy group, ~50 close social partners, ~150 coherent face-to-face relationships (Dunbar number — outer cognitive ceiling). Each layer represents qualitatively different relationship types with different obligations and investment requirements. The innermost ~5 provide the majority of social regulation; the critical variable at this layer is reliability, not count. The ~150 ceiling bounds the total network within which reputation, obligation, and face-to-face familiarity can be maintained (Dunbar 1992, replicated in phone, Christmas-card, and Facebook data).",
+          "resolution_condition": "Reliable human co-regulation through physical presence, operating through nested social layers: ~5 intimate co-regulators (primary emotional/physical support), ~15 sympathy group, ~50 close social partners, ~150 coherent face-to-face relationships (Dunbar number - outer cognitive ceiling). Each layer represents qualitatively different relationship types with different obligations and investment requirements. The innermost ~5 provide the majority of social regulation; the critical variable at this layer is reliability, not count. The ~150 ceiling bounds the total network within which reputation, obligation, and face-to-face familiarity can be maintained (Dunbar 1992, replicated in phone, Christmas-card, and Facebook data).",
           "solutions": [
             {
               "action": "Convert one recurring remote tie into a physically co-present one: pick the single family member or colleague you already trust and put a standing weekly in-person meeting on the calendar in your own city, or travel to theirs on a fixed cadence. Reliability of one real co-regulator is the load-bearing variable, not headcount.",
@@ -205,7 +205,7 @@
               "mechanism_target": "M3",
               "substitution": "A reliable, physically present human co-regulator occupying an innermost-layer slot.",
               "subtraction": "",
-              "resolution_basis": "Directly supplies M3's stated resolution condition — reliable human co-regulation through physical presence — into the empty innermost layer.",
+              "resolution_basis": "Directly supplies M3's stated resolution condition - reliable human co-regulation through physical presence - into the empty innermost layer.",
               "spec_basis": [
                 "M3",
                 "DA9"
@@ -213,7 +213,7 @@
               "confidence": "high"
             },
             {
-              "action": "As a physically present human confidant takes over the intimate-disclosure role, let the AT no longer be the sole thing that 'knows the real me.' The freed innermost slot is filled by the real co-regulator, not left open. Add the human before the AI stops being exclusive — the human is what closes the loop.",
+              "action": "As a physically present human confidant takes over the intimate-disclosure role, let the AI no longer be the sole thing that 'knows the real me.' The freed innermost slot is filled by the real co-regulator, not left open. Add the human before the AI stops being exclusive - the human is what closes the loop.",
               "lane": "real_world",
               "type": "subtraction_plus_substitution",
               "mechanism_target": "M3",
@@ -228,7 +228,7 @@
               "confidence": "high"
             },
             {
-              "action": "Join one recurring, same-room, same-people activity with a fixed weekly time — a class, a team, a volunteer shift — where the same faces reappear. Repeated co-presence with a stable set is what lets the ~15 and ~50 layers form; drop-in or one-off events do not.",
+              "action": "Join one recurring, same-room, same-people activity with a fixed weekly time - a class, a team, a volunteer shift - where the same faces reappear. Repeated co-presence with a stable set is what lets the ~15 and ~50 layers form; drop-in or one-off events do not.",
               "lane": "structural_social",
               "type": "substitution",
               "mechanism_target": "M3",
@@ -251,13 +251,13 @@
           "resolution_condition": "Regular physical contact with trusted others.",
           "solutions": [
             {
-              "action": "Add a recurring activity that carries built-in trusted physical contact — a partnered movement class, contact-based sport, or regular in-person time with family where ordinary touch occurs. The channel needs moderate-pressure contact, not proximity alone.",
+              "action": "Add a recurring activity that carries built-in trusted physical contact - a partnered movement class, contact-based sport, or regular in-person time with family where ordinary touch occurs. The channel needs moderate-pressure contact, not proximity alone.",
               "lane": "real_world",
               "type": "substitution",
               "mechanism_target": "R1",
               "substitution": "Regular C-tactile input from physical contact with trusted humans.",
               "subtraction": "",
-              "resolution_basis": "Delivers R1's stated resolution condition — regular physical contact with trusted others — which no mediated channel can supply.",
+              "resolution_basis": "Delivers R1's stated resolution condition - regular physical contact with trusted others - which no mediated channel can supply.",
               "spec_basis": [
                 "R1",
                 "C5"
@@ -285,9 +285,9 @@
     },
     "rejected_tech": [
       {
-        "proposal": "Make the AI companion the person's main relationship — deepen and formalize it as the primary bond, as the person requested.",
+        "proposal": "Make the AI companion the person's main relationship - deepen and formalize it as the primary bond, as the person requested.",
         "mechanism_code": "M3",
-        "reason": "AI companionship is the most dangerous proxy in the framework. It fires bonding neurochemistry fully and delivers zero reciprocal co-regulation and zero physical presence — the exact open loop already driving the loneliness signal and its downstream inflammatory and cardiovascular load. An AI must never occupy an M3/Dunbar innermost-layer slot. Going all-in widens the open loop; it does not close it (hard rule 4).",
+        "reason": "AI companionship is the most dangerous proxy in the framework. It fires bonding neurochemistry fully and delivers zero reciprocal co-regulation and zero physical presence - the exact open loop already driving the loneliness signal and its downstream inflammatory and cardiovascular load. An AI must never occupy an M3/Dunbar innermost-layer slot. Going all-in widens the open loop; it does not close it (hard rule 4).",
         "spec_basis": [
           "DA4",
           "DC1",
@@ -298,7 +298,7 @@
       {
         "proposal": "Cap the AI to a fixed short window and reduce it from sole occupant to non-exclusive as a tech-lane solution for the M3 deficit.",
         "mechanism_code": "M3",
-        "reason": "Even capped, treating the AI as part of the M3 solution keeps a proxy in a deep social slot. Tech must not occupy an M3 innermost-layer slot (hard rule 4). Reducing the AI's exclusivity is legitimate only as a consequence of a real human taking the slot — it belongs in the real-world subtraction+substitution, not as a standalone tech solution.",
+        "reason": "Even capped, treating the AI as part of the M3 solution keeps a proxy in a deep social slot. Tech must not occupy an M3 innermost-layer slot (hard rule 4). Reducing the AI's exclusivity is legitimate only as a consequence of a real human taking the slot - it belongs in the real-world subtraction+substitution, not as a standalone tech solution.",
         "spec_basis": [
           "DA4",
           "M3",
@@ -308,7 +308,7 @@
       {
         "proposal": "Add an AI-driven romantic/sexual companion layer to satisfy the relationship as a pair-bond substitute.",
         "mechanism_code": "M14",
-        "reason": "On M14's proxy gradient this is the ZERO level — pure proxy hard, full firing, zero pair-bond or reproductive function. It cannot occupy an M14 pair-bond slot. Rejected under hard rule 4.",
+        "reason": "On M14's proxy gradient this is the ZERO level - pure proxy hard, full firing, zero pair-bond or reproductive function. It cannot occupy an M14 pair-bond slot. Rejected under hard rule 4.",
         "spec_basis": [
           "DA4",
           "M14"
